@@ -1,0 +1,20 @@
+.pricing-page {
+  min-height: 100vh;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+
+
+  align-items: flex-start; 
+ 
+}
+
+.pricing-wrapper {
+  background-color: #ffffff;
+
+  max-width: 1300px;
+  padding: 80px 60px;
+  display: flex;
+
+}
